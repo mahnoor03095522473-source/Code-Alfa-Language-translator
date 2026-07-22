@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Language Translator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🌍 Language Translator</h1>
+
+  <textarea id="inputText" placeholder="Enter text here..."></textarea>
+
+  <div class="row">
+    <select id="fromLang"></select>
+
+    <button id="swapBtn">⇄</button>
+
+    <select id="toLang"></select>
+  </div>
+
+  <button id="translateBtn">Translate</button>
+
+  <textarea id="outputText" placeholder="Translated text..." readonly></textarea>
+
+  <div class="buttons">
+    <button id="copyBtn">Copy</button>
+    <button id="clearBtn">Clear</button>
+    <button id="speakBtn">🔊 Speak</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
